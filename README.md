@@ -36,7 +36,7 @@ python retail_pricing_recommender.py
 6. Run Streamlit app
 
 ```
-streamlit run retail_pricing_app.py
+python -m streamlit run retail_pricing_app.py
 ```
 
 If you run into import errors, confirm you're in the activated venv and that `pip install -r requirements.txt` completed without errors.
