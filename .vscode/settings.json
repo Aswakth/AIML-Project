@@ -1,0 +1,11 @@
+{
+    // Recommended interpreter path for this workspace (Windows)
+    "python.defaultInterpreterPath": "${workspaceFolder}\\venv\\Scripts\\python.exe",
+    // Help Pylance find packages installed in the workspace venv
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}\\venv\\Lib\\site-packages"
+    ],
+    // Use Pylance for analysis (explicit)
+    "python.languageServer": "Pylance",
+    "python.analysis.typeCheckingMode": "basic"
+}
